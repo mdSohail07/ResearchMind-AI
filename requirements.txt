@@ -1,0 +1,36 @@
+# Core LLM
+google-genai>=1.30.0
+
+# LangChain
+langchain>=0.3.27
+langchain-core>=0.3.75
+langchain-community>=0.3.27
+langchain-google-genai>=2.1.10
+
+# LangGraph
+langgraph>=0.6.0
+
+# Tavily Search
+tavily-python>=0.7.11
+
+# Web Scraping
+beautifulsoup4>=4.13.4
+requests>=2.32.5
+lxml>=6.0.0
+
+# Environment Variables
+python-dotenv>=1.1.1
+
+# React Agent / Chains
+pydantic>=2.11.7
+
+# Async Support
+httpx>=0.28.1
+aiohttp>=3.12.15
+
+# Logging & Utilities
+rich>=14.1.0
+typing-extensions>=4.15.0
+
+# Optional Development
+ipython>=9.4.0
